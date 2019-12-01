@@ -41,7 +41,7 @@ Behaviour tree:
 ![Behaviour tree](https://imgur.com/ubt1OhJ)
 This behaviour tree will keep the Technic wander in their area until he is assigned a task, in which case he will leave that node of the BT and start his subtree to do what he was order
 That tree starts by getting his task details (he doesn't go nowhere he just gets them by the game controller), then he goes to where he is needed, using a switch on the BT (I didn't put it in this scheme since it'd have taken too much space for something that is not much important to know exactly to get an idea of the BT). After that he will go back home and start wandering again
-# ## ### 
+
 In the most recent build the price for each match can be adjusted to have different effects for the players. We also added the hability to purchase more setups or vending machines to keep your players happy and giving you money 
 
 Current areas:
